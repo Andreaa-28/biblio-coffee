@@ -20,3 +20,9 @@
 | RF-09 | Añadir mejoras, editar o modificar funciones de la web | Administrador/Bibliotecario | S |
 | RF-10 | Registrar y resolver incidencias o errores en las sesiones y reservas de las mesas | Administrador/Bibliotecario | S |
 ## 3. Requisitos no funcionales
+| ID | Tipo | Requisito medible | ¿Cómo lo compruebo? |
+|----|------|-------------------|---------------------|
+| RNF-01 | Usabilidad | Reservar una mesa e iniciar el temporizador de la sesión de estudio | Prueba con un compañero |
+| RNF-02 | Compatibilidad | Las reservas de mesa y el temporizador funcionan sin fallos en Chrome, Edge, Firefox y Opera | Prueba de una sesión en los cuatro navegadores |
+| RNF-03 | Rendimiento | La página principal y la disponibilidad de mesas cargan en menos de 2,5 segundos | Prueba con Lighthouse de Google Chrome |
+| RNF-04 | Seguridad | Contraseñas y acceso a sesiones seguras | Ciberseguridad y revisión de la base de datos |
